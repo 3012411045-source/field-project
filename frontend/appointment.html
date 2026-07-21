@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Appointment Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f4f8;
+    }
+
+    /* Back Button (Top Left Corner) */
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #00aaff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      z-index: 1000;
+    }
+
+    .back-btn:hover {
+      background-color: #0077cc;
+    }
+
+    header {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 5px;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 600px;
+      margin: 60px auto 20px;
+    }
+
+    h2 {
+      color: #003366;
+      text-align: center;
+    }
+
+    form {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button[type="submit"] {
+      background-color: #003366;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: hand;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #0055aa;
+    }
+
+    footer {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">← Back</button>
+
+  <!-- Header -->
+  <header>
+    <h1> Malti Hospital</h1>
+    <p>Book Your Appointment Online</p>
+  </header>
+
+  <!-- Appointment Form -->
+  <main>
+    <h2>Appointment Booking Form</h2>
+    <form  action="https://formspree.io/f/mdkpqovr" method="POST">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required><br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" placeholder="Enter your age" required><br>
+
+      <label for="gender">Gender:</label><br>
+      <select id="gender" name="gender" required>
+        <option value="">--Select Gender--</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select><br>
+
+      <label for="department">Department:</label><br>
+      <select id="department" name="department" required>
+        <option value="">--Select Department--</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="General">General Medicine</option>
+      </select><br>
+
+      <label for="doctor">Preferred Doctor:</label><br>
+      <input type="text" id="doctor" name="doctor" placeholder="Doctor's Name (Optional)"><br>
+
+      <label for="date">Appointment Date:</label><br>
+      <input type="date" id="date" name="date" required><br>
+
+      <label for="time">Appointment Time:</label><br>
+      <input type="time" id="time" name="time" required><br>
+
+      <label for="phone">Contact Number:</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+      <label for="message">Additional Notes:</label><br>
+      <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea><br>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Contact Us:</strong> | Phone: +91 9421535810 | Email: hemantmeghawat1977@gmail.com</p>
+    <p>&copy; 2025 Malti Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function goBack() {
+      // Go back to the previous (main) webpage
+      window.history.back();
+    }
+  </script>
+
+</body>
+</html>

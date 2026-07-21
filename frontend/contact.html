@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - Malti Hospital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Back Button (Top Left Corner) */
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #00aaff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      z-index: 1000;
+    }
+
+    .back-btn:hover {
+      background-color: #0077cc;
+    }
+
+    header {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: 80px auto 40px;
+    }
+
+    h2 {
+      color: #003366;
+      text-align: center;
+    }
+
+    section {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    h3 {
+      color: #003366;
+    }
+
+    footer {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">← Back</button>
+
+  <!-- Header -->
+  <header>
+    <h1>Malti Hospital</h1>
+    <p>We are here to help you 24/7</p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <h2>Contact Us</h2>
+    
+    <!-- Hospital Contact Info -->
+    <section>
+      <h3>Our Address</h3>
+      <p><strong>Malti Hospital</strong><br>
+      Malati hospital, Galli No-3, Near Shivaji Putala, Zodage</p>
+
+      <h3>Phone</h3>
+      <p>+91 9421535810</p>
+
+      <h3>Email</h3>
+      <p>hemantmeghawat1977@gmail.com</p>
+
+      <h3>Working Hours</h3>
+      <p>Mon - Sat: 9:00 AM - 9:00 PM<br>
+      Sunday: Emergency Services Only</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Malti Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function goBack() {
+      // Go back to the previous (main) webpage
+      window.history.back();
+    }
+  </script>
+
+</body>
+</html>

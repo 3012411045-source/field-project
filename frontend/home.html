@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malti Hospital - Home</title>
+  <style>
+    body { 
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      overflow-x: hidden;
+      color: #ffffff;
+    }
+
+    /* Background Slideshow */
+    .slideshow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .slideshow img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slideshow img.active {
+      opacity: 1;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center; /* Center the content horizontally */
+      align-items: center;
+      background: rgba(0, 51, 102, 0.9);
+      padding: 15px 50px;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #ffffff;
+      letter-spacing: 1px;
+      margin-right: 30px;
+    }
+
+    .menu ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu ul li {
+      margin: 0 15px;
+    }
+
+    .menu ul li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 5px 10px;
+      border-radius: 3px;
+    }
+
+    .menu ul li a:hover {
+      color: #00aaff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-content {
+      max-width: 800px;
+      padding: 30px;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #00aaff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .cta-button:hover {
+      background: #0077cc;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 80px 50px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #003366;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 36px;
+      margin-bottom: 50px;
+      color: #003366;
+    }
+
+    .feature-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .feature {
+      width: 250px;
+      margin: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature h3 {
+      color: #003366;
+      margin-bottom: 15px;
+    }
+
+    .feature p {
+      color: #666;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0, 51, 102, 0.9);
+      color: white;
+      padding: 40px 50px;
+      text-align: center;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .footer-section {
+      width: 250px;
+      margin: 20px;
+    }
+
+    .footer-section h3 {
+      margin-bottom: 20px;
+      color: #00aaff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 20px;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 15px 20px;
+        flex-direction: column;
+      }
+      
+      .menu ul {
+        margin: 10px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      
+      .hero h1 {
+        font-size: 36px;
+      }
+      
+      .hero p {
+        font-size: 18px;
+      }
+      
+      .features {
+        padding: 50px 20px;
+      }
+      
+      .feature-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      footer {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Slideshow -->
+  <div class="slideshow">
+    <img src="hospital1.webp" class="active" alt="Hospital Image 1">
+    <img src="blk_opd-1-min.webp" alt="Hospital Image 2">
+    <img src="premium_photo-1675686363477-c28d5bf65adb.jpeg" alt="Hospital Image 3">
+    <img src="images.jpeg" alt="Hospital Image 4">
+    <img src="gettyimages-1282880747-612x612.jpg" alt="Hospital Image 5">
+  </div>
+
+  <!-- Centered Navbar (No Search Box) -->
+  <div class="navbar">
+    <h2 class="logo">Malti Hospital</h2>
+    <div class="menu">
+      <ul>
+        <li><a href="appointment.html">APPOINTMENT</a></li>
+        <li><a href="department.html">DEPARTMENT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Malti Hospital</h1>
+      <p>Your health is our priority. We provide exceptional medical care with state-of-the-art facilities and experienced healthcare professionals.</p>
+      <a href="appointment.html" class="cta-button">Book an Appointment</a>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Why Choose Malti Hospital</h2>
+    <div class="feature-container">
+      <div class="feature">
+        <h3>24/7 Emergency Care</h3>
+        <p>Our emergency department is open round the clock with specialized medical staff ready to handle any medical emergency.</p>
+      </div>
+      <div class="feature">
+        <h3>Expert Doctors</h3>
+        <p>Our team consists of highly qualified and experienced doctors across various medical specialties.</p>
+      </div>
+      <div class="feature">
+        <h3>Advanced Technology</h3>
+        <p>We utilize the latest medical technology and equipment for accurate diagnosis and effective treatment.</p>
+      </div>
+      <div class="feature">
+        <h3>Patient-Centered Care</h3>
+        <p>We prioritize your comfort and well-being with personalized care plans and compassionate service.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Malati hospital, Galli No-3, Near Shivaji Putala, Zodage</p>
+        <p>Phone: +91 9421535810 </p>
+        <p>Email: info@maltihospital.com</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <p><a href="appointment.html" style="color: white;">Appointment</a></p>
+        <p><a href="department.html" style="color: white;">Departments</a></p>
+        <p><a href="contact.html" style="color: white;">Contact</a></p>
+      </div>
+      <div class="footer-section">
+        <h3>Emergency Services</h3>
+        <p>Emergency: +91 9421535810 </p>
+        <p>Ambulance: 108 </p>
+        <p>24/7 Available</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Malti Hospital. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const slides = document.querySelectorAll('.slideshow img');
+    let index = 0;
+
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 2000); // changes every 2 seconds
+  </script>
+
+</body>
+</html>

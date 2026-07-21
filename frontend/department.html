@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Departments</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Back Button (Top Left Corner) */
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #00aaff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      z-index: 1000;
+    }
+
+    .back-btn:hover {
+      background-color: #0077cc;
+    }
+
+    header {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #f0f0f0;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #007BFF;
+    }
+
+    footer {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">← Back</button>
+
+  <!-- Header -->
+  <header>
+    <h1>Malti Hospital</h1>
+    <p>Providing Excellence in Healthcare</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#cardiology">Cardiology</a>
+    <a href="#neurology">Neurology</a>
+    <a href="#orthopedics">Orthopedics</a>
+    <a href="#pediatrics">Pediatrics</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Department: Cardiology -->
+    <section id="cardiology">
+      <h2>Cardiology Department</h2>
+      <p>
+        Our cardiology department specializes in diagnosing and treating heart-related conditions. 
+        Services include ECG, echocardiography, angioplasty, and cardiac rehabilitation programs.
+      </p>
+    </section>
+
+    <!-- Department: Neurology -->
+    <section id="neurology">
+      <h2>Neurology Department</h2>
+      <p>
+        The neurology team provides advanced care for brain, spine, and nerve disorders. 
+        We offer treatments for epilepsy, stroke, Parkinson’s disease, and migraines.
+      </p>
+    </section>
+
+    <!-- Department: Orthopedics -->
+    <section id="orthopedics">
+      <h2>Orthopedics Department</h2>
+      <p>
+        Our orthopedics department offers comprehensive bone and joint care including joint replacement, 
+        spine surgery, and sports injury management.
+      </p>
+    </section>
+
+    <!-- Department: Pediatrics -->
+    <section id="pediatrics">
+      <h2>Pediatrics Department</h2>
+      <p>
+        The pediatrics department provides healthcare for infants, children, and adolescents. 
+        Services include vaccinations, growth monitoring, and pediatric emergency care.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p><strong>Contact Us:</strong> | Phone: +91 9421535810 | Email: hemantmeghawat1977@gmail.com</p>
+    <p>&copy; 2025 Malti Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function goBack() {
+      // Go back to the previous (main) webpage
+      window.history.back();
+    }
+  </script>
+
+</body>
+</html>
